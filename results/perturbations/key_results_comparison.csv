@@ -1,0 +1,13 @@
+Dataset,Model,Clean_Accuracy,Accuracy_at_0.5,Flip_Rate_at_0.5,Accuracy_Drop
+linear,perceptron,98.5,86.15,13.5,12.35
+linear,svm,99.0,86.8,12.9,12.2
+linear,mlp,99.5,86.58,13.32,12.92
+two_moons,perceptron,89.5,87.78,7.13,1.72
+two_moons,svm,100.0,87.7,12.3,12.3
+two_moons,mlp,100.0,89.45,10.55,10.55
+circles,perceptron,47.5,49.65,10.85,-2.15
+circles,svm,99.5,78.48,21.68,21.02
+circles,mlp,99.5,78.7,21.45,20.8
+breast_cancer,perceptron,95.61,91.89,6.89,3.73
+breast_cancer,svm,98.25,95.13,3.9,3.11
+breast_cancer,mlp,96.49,93.29,5.48,3.2

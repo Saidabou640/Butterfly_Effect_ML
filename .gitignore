@@ -1,5 +1,4 @@
-@"
-# Python environment
+﻿# Python environments
 .venv/
 venv/
 
@@ -7,11 +6,9 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Jupyter
-.ipynb_checkpoints/
-
-# VS Code
+# Editors
 .vscode/
+.ipynb_checkpoints/
 
 # Operating system
 .DS_Store
@@ -19,4 +16,9 @@ Thumbs.db
 
 # Temporary files
 *.tmp
-"@ | Set-Content .gitignore
+
+# Trained models and scalers
+*.joblib
+
+# Presentations
+*.pptx
